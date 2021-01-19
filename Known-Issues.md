@@ -1,3 +1,3 @@
 # Linux
-A white background window appears and nothing else
+**A white background window appears and nothing else**
 Solution: Disable Wayland
