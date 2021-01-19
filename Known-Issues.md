@@ -1,1 +1,3 @@
-Known issues with a possible fix
+# Linux
+A white background window appears and nothing else
+Solution: Disable Wayland
