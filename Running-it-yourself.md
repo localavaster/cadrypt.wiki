@@ -33,7 +33,7 @@ Just navigate to the folder again in terminal and run
 `
 flutter pub get (this only needs to be done once!)
 
-and then whenever you want to run the program, use the command below
+and then whenever you want to run the program use the command below
 
 flutter run -d linux
 `
