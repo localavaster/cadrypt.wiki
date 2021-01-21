@@ -1,4 +1,4 @@
-# Linux
+# Linux Installing
 Step 0
 Download all the files and extract to a location
 
@@ -21,7 +21,9 @@ Run these lines in your terminal
 For the flutter config command, ensure you are using double dashes at the start with no space 
 
 flutter channel dev
+
 flutter upgrade
+
 flutter config --enable-linux-desktop
 
 then restart your terminal
@@ -32,6 +34,8 @@ Finally, the last step, In your terminal navigate to the extracted folder of cad
 `
 flutter pub get
 `
+
+# Linux Running
 
 Thats it! now whenever you want to launch the program, just navigate to the cadrypt folder and run this command
 
