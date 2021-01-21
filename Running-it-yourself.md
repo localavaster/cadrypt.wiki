@@ -1,6 +1,7 @@
 # Linux
 Step 0
 Download all the files and extract to a location
+
 Step 1
 Open your terminal
 run this command 
@@ -23,7 +24,6 @@ flutter channel dev
 flutter upgrade
 flutter config --enable-linux-desktop
 `
-
 then restart your terminal
 
 Once that is done you are ready to go!
