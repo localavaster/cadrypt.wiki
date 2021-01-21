@@ -23,7 +23,15 @@ For the flutter config command, ensure you are using double dashes at the start 
 `
 flutter channel dev
 
+`
+
+`
+
 flutter upgrade
+
+`
+
+`
 
 flutter config --enable-linux-desktop
 `
