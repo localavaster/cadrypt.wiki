@@ -19,11 +19,13 @@ Navigate to the extracted folder in your terminal (using CD or any equivalent)
 Step 4 
 Run these lines in your terminal
 For the flutter config command, ensure you are using double dashes at the start with no space 
+
 `
 flutter channel dev
 flutter upgrade
 flutter config --enable-linux-desktop
 `
+
 then restart your terminal
 
 Once that is done you are ready to go!
