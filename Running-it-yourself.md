@@ -22,20 +22,25 @@ For the flutter config command, ensure you are using double dashes at the start 
 
 `
 flutter channel dev
+
 flutter upgrade
+
 flutter config --enable-linux-desktop
 `
 
 then restart your terminal
 
-Once that is done you are ready to go!
+Finally, the last step, In your terminal navigate to the extracted folder of cadrypt and run this command once
 
-Just navigate to the folder again in terminal and run
 
 `
-flutter pub get (this only needs to be done once!)
+flutter pub get
+`
 
-and then whenever you want to run the program use the command below
+Thats it! now whenever you want to launch the program, just navigate to the cadrypt folder and run this command
 
+For future releases, you will not have to do the above steps again
+
+`
 flutter run -d linux
 `
