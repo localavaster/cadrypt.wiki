@@ -1,4 +1,5 @@
 # V 2.0
+- Possible performance improvements
 - Added cribbing functionality
 - Added console output for copying/distance showing/cribbing, etc
 - Added a new statistic that shows the average distance until a rune repeats
