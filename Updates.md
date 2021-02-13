@@ -1,3 +1,14 @@
+# V 3.0
+- Performance improvements
+- **Rewrote cribbing functionality, aswell as expanded it/improved every aspect**
+- Added a frequency graph
+- Added a way to sort nGrams
+- Shift-clicking runes for multi selection now works
+- Modified color of cipher grid just a tad
+- Added more highlighted modes/grid modes
+- Added IoC to selection
+- Probably a lot more
+
 # V 2.0
 - Possible performance improvements
 - **Added cribbing functionality**
